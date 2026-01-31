@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <body> 
+    
+    <!--menu-->
+<nav class="navbar navbar-expand-lg fixed-top navbar-dark transition-all" id="mainNav">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            FLORISTERIA
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">INICIO</a></li>
+                <li class="nav-item"><a class="nav-link" href="NOSOTROS.html">NOSOTROS</a></li>
+                <li class="nav-item"><a class="nav-link" href="SERVICIOS.html">SERVICIOS</a></li>
+                <li class="nav-item"><a class="nav-link" href="TIENDA.html">TIENDA</a></li>
+                <li class="nav-item"><a class="nav-link" href="CONTACTO.html">CONTACTO</a></li>
+            </ul>
+            
+            <div class="navbar-icons d-none d-lg-flex align-items-center">
+                <a href="#"><i class="bi bi-search"></i></a>
+                <a href="#" class="position-relative ms-3">
+                    <i class="bi bi-cart3"></i>
+                    <span class="badge position-absolute top-0 start-100 translate-middle bg-danger border border-light rounded-circle p-1">
+                        <span class="visually-hidden">Items</span>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- hero -->
+
+<section class="hero-section">
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="6000">
+        
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+        </div>
+
+        <div class="carousel-inner">
+            
+            <div class="carousel-item active">
+                <div class="hero-slide" style="background-image: url('images/bg1-hero.jpg');">
+                    <div class="hero-overlay"></div> <div class="container h-100">
+                        <div class="row h-100 align-items-center justify-content-center">
+                            <div class="col-lg-8 text-center hero-content">
+                                <span class="hero-subtitle">Pasión por los detalles</span>
+                                <h1 class="hero-title">EL SUEÑO DE TODO<br>FLORISTA HECHO REALIDAD</h1>
+                                <p class="hero-desc d-none d-md-block">Creamos momentos inolvidables con la frescura de la naturaleza</p>
+                                <a href="TIENDA.html" class="btn-hero mt-4">DESCUBRIR MÁS</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="hero-slide" style="background-image: url('images/bg2-hero.jpg');">
+                    <div class="hero-overlay"></div> <div class="container h-100">
+                        <div class="row h-100 align-items-center justify-content-center">
+                            <div class="col-lg-8 text-center hero-content">
+                                <span class="hero-subtitle">Nueva Colección</span>
+                                <h1 class="hero-title">REGALA EMOCIONES<br>QUE PERDURAN</h1>
+                                <p class="hero-desc d-none d-md-block">Diseños exclusivos para las personas más especiales</p>
+                                <a href="TIENDA.html" class="btn-hero mt-4">VER TIENDA</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+</section>
+
+<!--nosotros-->
+<section class="about-section py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6 content-wrapper">
+                <img src="images/nosotros-inicio.jpg" class="watermark-bg" alt="">
+                
+                <div class="text-content">
+                    <span class="subtitle-script-dark">Regalos maravillosos</span>
+                    <h2 class="section-title-dark">TIENDA DE FLORES</h2>
+                    <p class="about-text">
+                        Proin gravida nibh vel velit auctor aliquet. Aenean sollicitudin, 
+                        lorem quis bibendum auctor, nisi elit consequat ipsum. Proin 
+                        gravida nibh vel velit auctor aliquet. Aenean sollicitudin, 
+                        lorem quis bibendum au.
+                    </p>
+                    <a href="NOSOTROS.html" class="btn-outline-dark-rose">SABER MÁS</a>
+                </div>
+            </div>
+
+            <div class="col-md-6 mt-4 mt-md-0">
+                <div class="about-image-container">
+                    <img src="images/nosotros-inicio.png" class="img-fluid" alt="Nuestra tienda">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--servicios-->
+<section class="pricing-section py-5 bg-white">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <span class="subtitle-script-dark">Eventos</span>
+            <h2 class="section-title-dark">NUESTRAS OFERTAS </h2>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="pricing-card">
+                    <div class="card-image-header" style="background-image: url('images/tarjeta1-eventos.jpg');">
+                        <div class="price-badge">
+                            <h3>$195</h3>
+                            <span>por mesa</span>
+                        </div>
+                    </div>
+                    <div class="card-content text-center">
+                        <h4 class="category-title">BODA</h4>
+                        <ul class="list-unstyled feature-list">
+                            <li>Proin gravida nibh vel velit</li>
+                            <li>Sollicitudin eneana, loremis</li>
+                            <li>bibe ndum auctor, nisi elit</li>
+                            <li>Velit Auctor Ali Quet</li>
+                        </ul>
+                        <a href="TIENDA.html" class="btn-outline-dark-rose">COMPRAR</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="pricing-card">
+                    <div class="card-image-header" style="background-image: url('images/tarjeta2-eventos.jpg');">
+                        <div class="price-badge">
+                            <h3>$250</h3>
+                            <span>por mesa</span>
+                        </div>
+                    </div>
+                    <div class="card-content text-center">
+                        <h4 class="category-title">ANIVERSARIO</h4>
+                        <ul class="list-unstyled feature-list">
+                            <li>Proin gravida nibh vel velit</li>
+                            <li>Sollicitudin eneana, loremis</li>
+                            <li>bibe ndum auctor, nisi elit</li>
+                            <li>Velit Auctor Ali Quet</li>
+                        </ul>
+                        <a href="TIENDA.html" class="btn-outline-dark-rose">COMPRA</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="pricing-card">
+                    <div class="card-image-header" style="background-image: url('images/tarjeta3-eventos.jpg');">
+                        <div class="price-badge">
+                            <h3>$195</h3>
+                            <span>por mesa</span>
+                        </div>
+                    </div>
+                    <div class="card-content text-center">
+                        <h4 class="category-title">CUMPLEAÑOS</h4>
+                        <ul class="list-unstyled feature-list">
+                            <li>Proin gravida nibh vel velit</li>
+                            <li>Sollicitudin eneana, loremis</li>
+                            <li>bibe ndum auctor, nisi elit</li>
+                            <li>Velit Auctor Ali Quet</li>
+                        </ul>
+                        <a href="TIENDA.html" class="btn-outline-dark-rose">COMPRA</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--seccion contadores-->
+<section class="parallax-counters">
+    <div class="container">
+        <div class="row text-center text-white">
+            <div class="col-md-3 col-6 mb-4 mb-md-0">
+                <h2 class="counter-number">85</h2>
+                <p class="counter-label">ENTRADAS DE BLOG</p>
+            </div>
+            <div class="col-md-3 col-6 mb-4 mb-md-0">
+                <h2 class="counter-number">25</h2>
+                <p class="counter-label">CLIENTES FELICES</p>
+            </div>
+            <div class="col-md-3 col-6 mb-4 mb-md-0">
+                <h2 class="counter-number">85</h2>
+                <p class="counter-label">OBRAS DE ARTE</p>
+            </div>
+            <div class="col-md-3 col-6 mb-4 mb-md-0">
+                <h2 class="counter-number">85</h2>
+                <p class="counter-label">PREMIOS WEB</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--galeria de fotos-->
+<section class="gallery-section py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="subtitle-script">Regalo maravilloso</span>
+            <h2 class="section-title">GALERÍA DE TRABAJOS</h2>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="gallery-item">
+                    <img src="images/tarjeta1-galeria.jpg" alt="Flores 1" class="img-fluid">
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="gallery-item">
+                    <img src="images/tarjeta2-galeria.jpg" alt="Flores 2" class="img-fluid">
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="gallery-item">
+                    <img src="images/tarjeta3-galeria.jpg" alt="Flores 3" class="img-fluid">
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="gallery-item">
+                    <img src="images/tarjeta4-galeria.jpg" alt="Flores 4" class="img-fluid">
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="gallery-item">
+                    <img src="images/tarjeta5-galeria.jpg" alt="Flores 5" class="img-fluid">
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="gallery-item">
+                    <img src="images/tarjeta6-galeria.jpg" alt="Flores 6" class="img-fluid">
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <a href="SERVICIOS.html" class="btn-ver-mas">VER MÁS</a>
+        </div>
+    </div>
+</section>
+
+<!--testimonios-->
+<section class="testimonials-split-section">
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+            
+            <div class="testimonial col-md-6 d-flex align-items-center justify-content-center bg-white py-5">
+                <div class="testimonial-container text-center px-5">
+                    <div class="testimonial-icon mb-3">
+                        <img src="images/icono-testimonios.jpg" alt="icon" width="40">
+                    </div>
+                    <h2 class="section-title-dark">Nuestros Clientes</h2>
+                    <span class="subtitle-script-pink">testimonios</span>
+                    
+                    <div id="testimonial-content" class="mt-4">
+                        <p class="testimonial-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Asperiores, facere perspiciatis possimus eius sed atque molestias voluptatibus velit corporis eligendi assumenda omnis distinctio error aliquam. Nulla, omnis? Consectetur, voluptatum inventore.
+                            
+                        </p>
+                        <i class="bi bi-quote quote-icon"></i>
+                        <h5 class="author-name mt-3">Fernanda Tamayo</h5>
+                    </div>
+
+                    <div class="avatar-list d-flex justify-content-center mt-4">
+                        <img src="images/testimonio-fernanda.png" class="avatar active" onclick="changeTestimonial(0)" alt="User 1">
+                        <img src="images/testimonio-salome.png" class="avatar" onclick="changeTestimonial(1)" alt="User 2">
+                        <img src="images/testimonio-fernanda.png" class="avatar" onclick="changeTestimonial(2)" alt="User 3">
+                    </div>
+                </div>
+            </div>
+
+            <!--testimonios-->
+            <div class="col-md-6 wedding-collection-bg d-flex align-items-center justify-content-center text-white py-5">
+                <div class="collection-frame text-center p-4">
+                    <h2 class="main-title-collection"> Coleccion de bodas</h2>
+                    <p class="collection-desc mt-3"> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dignissimos incidunt quia 
+                        
+                    </p>
+                    <a href="NOSOTROS.html" class="btn-shop-now mt-4">VER MAS</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!--catalogo-->
+<section class="products-section py-5 bg-white">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <div class="section-icon mb-2">
+                <img src="images/icono-testimonios.jpg" alt="Icono" width="40">
+            </div>
+            <h2 class="section-title-dark">Nuestro Catalogo</h2>
+            <span class="subtitle-script-purple">Una muestra de los mejores regalos</span>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4 text-center">
+                <div class="product-item">
+                    <div class="product-image-wrapper">
+                        <img src="images/tarjeta6-galeria.jpg" class="img-fluid" alt="Sunshine Rose">
+                    </div>
+                    <div class="product-info mt-3">
+                        <h4 class="product-name">Ramo de rosas</h4>
+                        <p class="product-category">Decoracion de boda</p>
+                        <a href="TIENDA.html" class="btn-price-now mt-4">$30.00</a>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 text-center">
+                <div class="product-item">
+                    <div class="product-image-wrapper">
+                        <img src="images/tarjeta4-galeria.jpg" class="img-fluid" alt="Afternoon Mimosas">
+                    </div>
+                    <div class="product-info mt-3">
+                        
+                        <h4 class="product-name">Ramo de mimosas</h4>
+                        <p class="product-category">Decoracion de casa</p>
+                        <a href="TIENDA.html" class="btn-price-now mt-4">$30.00</a>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 text-center">
+                <div class="product-item">
+                    <div class="product-image-wrapper">
+                        <img src="images/tarjeta6-galeria.jpg" class="img-fluid" alt="GlobalRose">
+                        
+                    </div>
+                    <div class="product-info mt-3">
+                        
+                        <h4 class="product-name">Ramo de margaritas</h4>
+                        <p class="product-category">Cumpleaños</p>
+                        <a href="TIENDA.html" class="btn-price-now mt-4">$30.00</a>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>    
+    </div>
+    
+</section>
+
+
+<!--formulario de contacto-->
+<section id="contacto" class="contact-section">
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+            <div class="col-md-6 contact-form-bg d-flex align-items-center justify-content-center py-5">
+                <div class="form-wrapper text-center">
+                    <div class="contact-icon mb-3">
+                        <img src="img/watering-can-icon.png" alt="Regadera" width="50">
+                    </div>
+                    
+                    <h2 class="contact-title">¿Tienes alguna pregunta?</h2>
+                    <p class="subtitle-script-white mb-5">Envianos un mensaje</p>
+
+                    <form id="flowerContactForm">
+                        <div class="mb-4">
+                            <input type="text" class="form-control rose-input" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="mb-4">
+                            <input type="email" class="form-control rose-input" placeholder="Tu correo " required>
+                        </div>
+                        <div class="mb-4">
+                            <textarea class="form-control rose-input" rows="4" placeholder="Tu mensaje" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-send-message">ENVIAR mensaje</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+    <div class="map-container h-100" style="min-height: 450px;">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.83543450937!2d144.9537353153167!3d-37.81732767975171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d4c2b349649%3A0xb6899234e56160b1!2sEnvato!5e0!3m2!1ses!2scl!4v1611593333333!5m2!1ses!2scl" 
+            width="100%" 
+            height="100%" 
+            style="border:0; display:block;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        </div>
+</div>
+    </div>
+</section>
+
+<!--llamado a la accion-->
+<section class="final-cta-section">
+    <div class="cta-overlay"></div>
+    
+    <div class="container-cta">
+        <div class="cta-content text-center">
+            <h4 class="cta-subtitle">Transforma tu hogar en un jardín eterno</h4>
+            
+            <h2 class="cta-title">Dale vida a cada rincón con arreglos frescos <br> que respiran frescura y estilo</h2>
+            
+            <a href="CONTACTO.html" class="btn-cta-outline">CONTACTANOS</a>
+        </div>
+    </div>
+</section>
+
+<!--footer-->
+<footer class="footer-roisin py-5">
+    <div class="container position-relative">
+        <div class="row">
+            <div class="col-lg-5 col-md-12 mb-5 mb-lg-0">
+                <div class="footer-logo mb-4">
+                    
+                    <span class="logo-font">Floristeria</span>
+                </div>
+                
+                <form class="newsletter-group mb-4">
+                    <div class="d-flex border-bottom border-dark pb-2">
+                        <input type="email" class="newsletter-input" placeholder="Dirección de correo electrónico">
+                        <button type="submit" class="btn-enviar">Enviar</button>
+                    </div>
+                </form>
+                
+            </div>
+
+            <div class="col-lg-2 col-md-4 col-6 mb-4">
+                <h5 class="footer-heading">Acerca de</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="NOSOTROS.html">NOSOTROS</a></li>
+                    <li><a href="SERVICIOS.html">SERVICIOS</a></li>
+                    <li><a href="TIENDA.html">TIENDA</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-2 col-md-4 col-6 mb-4">
+                <h5 class="footer-heading">Contacto</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="CONTACTO.html">Contáctenos</a></li>
+                    <li><a href="NOSOTROS.html">Preguntas frecuentes</a></li>
+                    <li><a href="NOSOTROS.html">Acerca de mí</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-4 mb-4">
+                <h5 class="footer-heading">Síganos</h5>
+                <div class="footer-socials">
+                    <a href="https://www.facebook.com/"><i class="bi bi-facebook"></i></a>
+                    <a href="https://x.com/"><i class="bi bi--x"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+
+        
+    </div>
+</footer>
+
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Servicios - Floristería</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/Seccion.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Floristeria</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">INICIO</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="nosotros.html">NOSOTROS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicios.html">SERVICIOS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="TIENDA.html">TIENDA</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">CONTACTO</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <script>
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('#mainNav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-dark', 'shadow');
+                nav.style.padding = "10px 0";
+            } else {
+                nav.classList.remove('bg-dark', 'shadow');
+                nav.style.padding = "20px 0";
+            }
+        });
+    </script>
+
+
+    <header class="about-hero" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('images/bg-servicios.jpg');">
+        <div class="container h-100 d-flex flex-column align-items-center justify-content-center text-center">
+            <span class="subtitle-script text-white">Nuestra Esencia</span>
+            <h1 class="display-3 text-white main-title">NUESTROS SERVICIOS</h1>
+        </div>
+    </header>
+
+    <section class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <span class="subtitle-script-pink">Elegancia Natural</span>
+                <h2 class="section-title-dark">VENTA Y ARREGLOS FLORALES</h2>
+                
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="service-card-flat">
+                        <i class="bi bi-flower1 display-5 mb-3 text-rose"></i>
+                        <h4>Venta de Flores</h4>
+                        <ul class="list-unstyled text-muted small">
+                            <li>Ramos Naturales (Rosas, Girasoles)</li>
+                            <li>Diseños Personalizados</li>
+                            <li>Flores Artificiales y Secas</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card-flat">
+                        <i class="bi bi-gift display-5 mb-3 text-rose"></i>
+                        <h4>Ocasiones</h4>
+                        <ul class="list-unstyled text-muted small">
+                            <li>Cumpleaños y Aniversarios</li>
+                            <li>San Valentín / Día de la Madre</li>
+                            <li>Arreglos Corporativos</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card-flat">
+                        <i class="bi bi-heart display-5 mb-3 text-rose"></i>
+                        <h4>Arreglos Románticos</h4>
+                        <ul class="list-unstyled text-muted small">
+                            <li>Cajas de Rosas</li>
+                            <li>Pétalos de Bienvenida</li>
+                            <li>Diseños Premium</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="digital-experience">
+        <div class="container text-center">
+            <h2 class="playfair mb-4">EXPERIENCIA DIGITAL </h2>
+            <div class="row">
+                <div class="col-md-3"><h5> Tienda Online</h5></div>
+                <div class="col-md-3"><h5> Pedidos WhatsApp</h5></div>
+                <div class="col-md-3"><h5> Pagos Seguros</h5></div>
+                <div class="col-md-3"><h5> Seguimiento</h5></div>
+            </div>
+            <div class="mt-5">
+                <a href="TIENDA.html" class="btn-rosebud">HACER PEDIDO AHORA</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-rose-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="subtitle-script-pink">Momentos Únicos</span>
+                <h2 class="section-title-dark">EVENTOS Y OCASIONES ESPECIALES</h2>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-4 mb-4 mb-lg-0 offset-lg-1">
+                    <img src="images/img-eventos.jpg" class="img-fluid shadow" alt="Eventos">
+                </div>
+                <div class="col-lg-6 px-lg-5">
+                    <div class="mb-4">
+                        <h4 class="playfair">Bodas</h4>
+                        <p class="text-muted small">Desde el ramo de novia hasta la decoración de iglesias, centros de mesa y arreglos para el auto nupcial.</p>
+                    </div>
+                    <div class="mb-4">
+                        <h4 class="playfair">Funerales</h4>
+                        <p class="text-muted small">Coronas florales, cruces y arreglos de condolencias sobrios para despedidas con respeto.</p>
+                    </div>
+                    <div class="mb-4">
+                        <h4 class="playfair">Eventos Sociales</h4>
+                        <p class="text-muted small">Bautizos, Graduaciones, Quinceañeros y cualquier celebración que requiera un toque floral.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="logistica-section py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-6 scroll-reveal">
+                <div class="card service-card-floral h-100">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-4">
+                            
+                            <h3 class="playfair mb-0">Logística y Detalles</h3>
+                        </div>
+                        <div class="divider-line mb-4"></div>
+                        <ul class="list-unstyled floral-list">
+                            <li><i class="bi bi-truck"></i> Entrega a domicilio (Urgentes mismo día)</li>
+                            <li><i class="bi bi-palette"></i> Diseño floral personalizado</li>
+                            <li><i class="bi bi-envelope-heart"></i> Tarjetas con mensajes</li>
+                            <li><i class="bi bi-camera"></i> Foto del arreglo antes del envío</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 scroll-reveal">
+                <div class="card service-card-floral h-100">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-4">
+                           
+                            <h3 class="playfair mb-0">Valor Agregado</h3>
+                        </div>
+                        <div class="divider-line mb-4"></div>
+                        <ul class="list-unstyled floral-list">
+                            <li><i class="bi bi-calendar-check"></i> Suscripciones semanales/mensuales</li>
+                            <li><i class="bi bi-building-check"></i> Decoración de oficinas y negocios</li>
+                            <li><i class="bi bi-gift"></i> Canastas de regalo (Chocolates y peluches)</li>
+                            <li><i class="bi bi-recycle"></i> Floristería Ecológica</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    
+
+    <footer class="footer-roisin py-5">
+    <div class="container position-relative">
+        <div class="row">
+            <div class="col-lg-5 col-md-12 mb-5 mb-lg-0">
+                <div class="footer-logo mb-4">
+                    
+                    <span class="logo-font">Floristeria</span>
+                </div>
+                
+                <form class="newsletter-group mb-4">
+                    <div class="d-flex border-bottom border-dark pb-2">
+                        <input type="email" class="newsletter-input" placeholder="Dirección de correo electrónico">
+                        <button type="submit" class="btn-enviar">Enviar</button>
+                    </div>
+                </form>
+                
+            </div>
+
+            <div class="col-lg-2 col-md-4 col-6 mb-4">
+                <h5 class="footer-heading">Acerca de</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="NOSOTROS.html">NOSOTROS</a></li>
+                    <li><a href="SERVICIOS.html">SERVICIOS</a></li>
+                    <li><a href="TIENDA.html">TIENDA</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-2 col-md-4 col-6 mb-4">
+                <h5 class="footer-heading">Contacto</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="CONTACTO.html">Contáctenos</a></li>
+                    <li><a href="NOSOTROS.html">Preguntas frecuentes</a></li>
+                    <li><a href="NOSOTROS.html">Acerca de mí</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-4 mb-4">
+                <h5 class="footer-heading">Síganos</h5>
+                <div class="footer-socials">
+                    <a href="https://www.facebook.com/"><i class="bi bi-facebook"></i></a>
+                    <a href="https://x.com/"><i class="bi bi--x"></i></a>
+                    <a href="https://www.instagram.com/"><i class="bi bi-instagram"></i></a>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="back-to-top-container d-none d-lg-block">
+            <div class="vertical-line"></div>
+            <a href="#heroCarousel" class="back-to-top-text">Volver arriba</a>
+        </div>
+    </div>
+</footer>
+    
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

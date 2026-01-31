@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nosotros - Floristería</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/Seccion.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Floristeria</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">INICIO</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="nosotros.html">NOSOTROS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicios.html">SERVICIOS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="TIENDA.html">TIENDA</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">CONTACTO</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <script>
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('#mainNav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-dark', 'shadow');
+                nav.style.padding = "10px 0";
+            } else {
+                nav.classList.remove('bg-dark', 'shadow');
+                nav.style.padding = "20px 0";
+            }
+        });
+    </script>
+
+
+    <header class="about-hero" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('images/bg2-nosotros.png');">
+        <div class="container h-100 d-flex flex-column align-items-center justify-content-center text-center">
+            <span class="subtitle-script text-white">Nuestra Esencia</span>
+            <h1 class="display-3 text-white main-title">SOBRE NOSOTROS</h1>
+        </div>
+    </header>
+
+    <section class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="row align-items-center g-5">
+                <div class="col-md-6">
+                    <span class="subtitle-script-pink">Un Lugar Perfecto</span>
+                    <h2 class="section-title-dark mb-4">QUIÉNES SOMOS</h2>
+                    <p class="text-muted">Nuestra floristería nació del deseo de convertir sentimientos en arte floral. Comenzamos como un pequeño sueño familiar y hoy nos diferencia nuestra capacidad de crear piezas únicas que hablan por nuestros clientes.</p>
+                    <p class="text-muted">Creemos que cada flor tiene un propósito y cada arreglo una historia que contar.</p>
+                </div>
+                <div class="col-md-6">
+                    <img src="images/imagen2-nosotros.jpg" class="img-fluid shadow-sm" alt="Historia">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--mision y vison-->
+
+    <section class="premium-split-section">
+    <div class="petal-container" id="petal-overlay"></div>
+
+    <div class="container-fluid p-0">
+        <div class="row g-0 align-items-center">
+            
+            <div class="col-lg-7 position-relative hero-image-side" 
+                 style="background-image: url('images/bg-mv.jpg');">
+                
+                <div class="glass-carousel-box">
+                    <div id="text-fade-carousel">
+                        <div class="slide active">
+                            <i class="bi bi-stars mb-3 d-block fs-3 text-white"></i>
+                            <h3 class="playfair italic text-white mb-3">Misión</h3>
+                            <p class="text-white-50">Ofrecer diseños florales exclusivos que ayuden a las personas a expresar sus emociones más profundas con elegancia y frescura natural.</p>
+                        </div>
+                        <div class="container-mision slide">
+                            <i class="bi bi-eye mb-3 d-block fs-3 text-white"></i>
+                            <h3 class="playfair italic text-white mb-3">Visión</h3>
+                            <p class="text-white-50">Ser la floristería referente en el futuro, representando la innovación en el arte floral y el compromiso con la sostenibilidad.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container-mv col-lg-5 p-5 p-lg-6 bg-white z-index-2">
+                <div class="content-wrapper px-md-4">
+                    <span class="text-uppercase ls-3 small text-rose-gold mb-3 d-block">Nuestra Filosofía</span>
+                    <h2 class="display-4 playfair mb-4">Cultivando <br><span class="italic">Emociones</span></h2>
+                    <p class="text-muted lead mb-5">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eos est laudantium tenetur reiciendis nam architecto quisquam error, cum voluptatibus in! Tenetur illo dolorum voluptates tempore iure dolorem numquam. Aperiam, quis?
+                    </p>
+                    <a href="CONTACTO.html" class="btn-custom-luxury">
+                        <span>CONSULTAR DISEÑO</span>
+                    </a>
+                </div>
+            </div>
+
+            
+
+        </div>
+    </div>
+</section>
+    
+
+    <section class="values-section py-5 bg-white">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <span class="subtitle-script-pink">Regalo Maravilloso</span>
+            <h2 class="section-title-dark">NUESTROS PILARES</h2>
+            <div class="mx-auto mt-2" style="width: 60px; height: 2px; background-color: #d4a373;"></div>
+        </div>
+
+        <div class="row g-5 text-center">
+            <div class="col-sm-6 col-lg-3">
+                <div class="pillar-item">
+                    <img src="images/calidad-testimonios.png" class="img-fluid mb-4 grayscale-hover-pillar" alt="Calidad">
+                    <h5 class="playfair">Calidad</h5>
+                    <p class="text-muted small italic">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+                <div class="pillar-item">
+                    <img src="images/puntualidad-valores.png" class="img-fluid mb-4 grayscale-hover-pillar" alt="Puntualidad">
+                    <h5 class="playfair">Puntualidad</h5>
+                    <p class="text-muted small italic">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+                <div class="pillar-item">
+                    <img src="images/amoraldetalle.testimonios.png" class="img-fluid mb-4 grayscale-hover-pillar" alt="Amor al Detalle">
+                    <h5 class="playfair">Amor al Detalle</h5>
+                    <p class="text-muted small italic">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+                <div class="pillar-item">
+                    <img src="images/confianza-valores.png" class="img-fluid mb-4 grayscale-hover-pillar" alt="Confianza">
+                    <h5 class="playfair">Confianza</h5>
+                    <p class="text-muted small italic">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+    <!--porque elegirnos-->
+    <section class="choosing-us-parallax py-5 text-white text-center">
+    <div class="parallax-overlay"></div>
+    
+    <div class="container position-relative z-index-2">
+        <h2 class="playfair mb-5 display-5 letter-spacing-2">¿POR QUÉ ELEGIRNOS?</h2>
+        
+        <div class="row g-4">
+            <div class="col-6 col-md-3 scroll-reveal">
+                <div class="icon-box">
+                    <i class="bi bi-person-check fs-1 mb-3"></i>
+                    <h5 class="small-title">ATENCIÓN PERSONALIZADA</h5>
+                    <p class="small d-none d-md-block">Lorem ipsum dolor sit amet elit.</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 scroll-reveal">
+                <div class="icon-box">
+                    <i class="bi bi-water fs-1 mb-3"></i>
+                    <h5 class="small-title">FLORES FRESCAS</h5>
+                    <p class="small d-none d-md-block">Calidad garantizada cada día.</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 scroll-reveal">
+                <div class="icon-box">
+                    <i class="bi bi-stars fs-1 mb-3"></i>
+                    <h5 class="small-title">DISEÑOS ÚNICOS</h5>
+                    <p class="small d-none d-md-block">Arte floral hecho a tu medida.</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 scroll-reveal">
+                <div class="icon-box">
+                    <i class="bi bi-clock-history fs-1 mb-3"></i>
+                    <h5 class="small-title">ENTREGAS PUNTUALES</h5>
+                    <p class="small d-none d-md-block">Llegamos justo en el momento.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-5 scroll-reveal">
+            <a href="CONTACTO.html" class="btn-rosebud-white">HACER PEDIDO AHORA</a>
+        </div>
+    </div>
+</section>
+
+    <section class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <span class="subtitle-script-pink">Regalo Maravilloso</span>
+                <h2 class="section-title-dark">NUESTRO EQUIPO</h2>
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <img src="images/testimonio-fernanda.png" class="img-fluid mb-3 grayscale-hover" alt="Florista">
+                    <h5 class="playfair">Ambar Vertis</h5>
+                    <p class="text-muted small italic">Florista Profesional</p>
+                </div>
+                <div class="col-md-4">
+                    <img src="images/testimonio-salome.png" class="img-fluid mb-3 grayscale-hover" alt="Florista">
+                    <h5 class="playfair">Amy Hunter</h5>
+                    <p class="text-muted small italic">Diseñadora Creativa</p>
+                </div>
+                <div class="col-md-4">
+                    <img src="images/testimonio-fernanda.png" class="img-fluid mb-3 grayscale-hover" alt="Florista">
+                    <h5 class="playfair">Mason Robinson</h5>
+                    <p class="text-muted small italic">Especialista en Eventos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-roisin py-5">
+    <div class="container position-relative">
+        <div class="row">
+            <div class="col-lg-5 col-md-12 mb-5 mb-lg-0">
+                <div class="footer-logo mb-4">
+                    
+                    <span class="logo-font">Floristeria</span>
+                </div>
+                
+                <form class="newsletter-group mb-4">
+                    <div class="d-flex border-bottom border-dark pb-2">
+                        <input type="email" class="newsletter-input" placeholder="Dirección de correo electrónico">
+                        <button type="submit" class="btn-enviar">Enviar</button>
+                    </div>
+                </form>
+                
+            </div>
+
+            <div class="col-lg-2 col-md-4 col-6 mb-4">
+                <h5 class="footer-heading">Acerca de</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="NOSOTROS.html">NOSOTROS</a></li>
+                    <li><a href="SERVICIOS.html">SERVICIOS</a></li>
+                    <li><a href="TIENDA.html">TIENDA</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-2 col-md-4 col-6 mb-4">
+                <h5 class="footer-heading">Contacto</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="CONTACTO.html">Contáctenos</a></li>
+                    <li><a href="NOSOTROS.html">Preguntas frecuentes</a></li>
+                    <li><a href="NOSOTROS.html">Acerca de mí</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-4 mb-4">
+                <h5 class="footer-heading">Síganos</h5>
+                <div class="footer-socials">
+                    <a href="https://www.facebook.com/"><i class="bi bi-facebook"></i></a>
+                    <a href="https://x.com/"><i class="bi bi--x"></i></a>
+                    <a href="https://www.instagram.com/"><i class="bi bi-instagram"></i></a>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="back-to-top-container d-none d-lg-block">
+            <div class="vertical-line"></div>
+            <a href="#heroCarousel" class="back-to-top-text">Volver arriba</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

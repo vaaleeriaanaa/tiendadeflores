@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Catálogo - Floristería</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/Seccion.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Floristeria</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">INICIO</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="nosotros.html">NOSOTROS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicios.html">SERVICIOS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="TIENDA.html">TIENDA</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">CONTACTO</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="about-hero" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('images/bg-tienda.jpg');">
+        <div class="container h-100 d-flex flex-column align-items-center justify-content-center text-center">
+            <span class="subtitle-script text-white">Nuestra Esencia</span>
+            <h1 class="display-3 text-white main-title">Nuestra Tienda</h1>
+        </div>
+    </header>
+
+
+    <!--productos del catalogo-->
+   <section class="shop-hero">
+    <div class="container text-center text-white">
+        <h1 class="display-4 serif-font">Tienda</h1>
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb justify-content-center">
+                <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                <li class="breadcrumb-item active">Tienda</li>
+            </ol>
+        </nav>
+    </div>
+</section>
+
+<div class="container my-5">
+    <div class="row">
+        <aside class="col-lg-3 pe-lg-5">
+            <div class="shop-sidebar">
+                <div class="mb-5">
+                    <div class="search-group">
+                        <input type="text" placeholder="Buscar productos...">
+                        <button><i class="bi bi-search"></i></button>
+                    </div>
+                </div>
+
+                <div class="mb-5">
+                    <h5 class="sidebar-title">Filter</h5>
+                    <div class="price-slider-container">
+                        <input type="range" class="form-range" min="30" max="300">
+                        <p class="mt-2 text-muted">PRECIO: $30 - $300</p>
+                        <button class="btn-filter">FILTRO</button>
+                    </div>
+                </div>
+
+                <div class="mb-5">
+                    <h5 class="sidebar-title">Categorias</h5>
+                    <ul class="list-unstyled category-list">
+                        <li>Cumpleaños</li>
+                        <li>Tarjetas</li>
+                        <li>Decoracion </li>
+                    </ul>
+                </div>
+
+                <div class="mb-5">
+                    <h5 class="sidebar-title">Tarjetas</h5>
+                    <div class="tag-cloud">
+                        <span class="badge-tag">Cumpleaños</span>
+                        <span class="badge-tag">Ramos</span>
+                        <span class="badge-tag">Tarjetas</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="col-lg-9">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <select class="form-select w-auto">
+                    <option>Ordenar por última</option>
+                    <option>Ordenar por precio: menor a mayor
+</option>
+                </select>
+                
+            </div>
+
+            <div class="row g-4">
+    <div class="col-md-6 col-lg-6 mb-4">
+        <div class="product-card text-center">
+            <div class="product-image-container">
+                <img src="images/img-tienda.jpg" class="img-fluid" alt="Sunshine Rose">
+                <div class="product-overlay">
+                    <button class="btn-quickview">QUICK VIEW</button>
+                    <button class="btn-options">SELECT OPTIONS</button>
+                </div>
+            </div>
+            <h4 class="product-name">Ramo de flores rosado y blanco</h4>
+            <p class="product-cat">Lorem ipsum dolor, sit amet consectetur </p>
+            <p class="product-price">$30.00</p>
+        </div>
+    </div>
+
+    <div class="col-md-6 col-lg-6 mb-4">
+        <div class="product-card text-center">
+            <div class="product-image-container">
+                <img src="images/img2-tienda.jpg" class="img-fluid" alt="Painted Skies">
+                <div class="product-overlay">
+                    <button class="btn-quickview">QUICK VIEW</button>
+                    <button class="btn-options">SELECT OPTIONS</button>
+                </div>
+            </div>
+            <h4 class="product-name">Promesa de Alba</h4>
+            <p class="product-cat">Lorem ipsum dolor, sit amet consectetur</p>
+            <p class="product-price">$60.00</p>
+        </div>
+    </div>
+
+    <div class="col-md-6 col-lg-6 mb-4">
+        <div class="product-card text-center">
+            <div class="product-image-container">
+                <img src="images/img3-tienda.jpg" class="img-fluid" alt="Midnight Lavender">
+                <div class="product-overlay">
+                    <button class="btn-quickview">QUICK VIEW</button>
+                    <button class="btn-options">SELECT OPTIONS</button>
+                </div>
+            </div>
+            <h4 class="product-name">Luz de Toscana</h4>
+            <p class="product-cat">Lorem ipsum dolor, sit amet consectetur</p>
+            <p class="product-price">$45.00</p>
+        </div>
+    </div>
+
+    <div class="col-md-6 col-lg-6 mb-4">
+        <div class="product-card text-center">
+            <div class="product-image-container">
+                <img src="images/img4-tienda.jpg" class="img-fluid" alt="White Orchids">
+                <div class="product-overlay">
+                    <button class="btn-quickview">QUICK VIEW</button>
+                    <button class="btn-options">SELECT OPTIONS</button>
+                </div>
+            </div>
+            <h4 class="product-name">Rosas atardecer</h4>
+            <p class="product-cat">Lorem ipsum dolor, sit amet consectetur</p>
+            <p class="product-price">$85.00</p>
+        </div>
+    </div>
+</div>
+
+
+            <nav class="mt-5">
+                <ul class="pagination justify-content-center custom-pagination">
+                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                    <li class="page-item"><a class="page-link" href="#"><i class="bi bi-chevron-right"></i></a></li>
+                </ul>
+            </nav>
+        </main>
+    </div>
+</div>
+
+    <script>
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('#mainNav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-dark', 'shadow');
+                nav.style.padding = "10px 0";
+            } else {
+                nav.classList.remove('bg-dark', 'shadow');
+                nav.style.padding = "20px 0";
+            }
+        });
+    </script>
+
+
+<footer class="footer-roisin py-5">
+    <div class="container position-relative">
+        <div class="row">
+            <div class="col-lg-5 col-md-12 mb-5 mb-lg-0">
+                <div class="footer-logo mb-4">
+                    
+                    <span class="logo-font">Floristeria</span>
+                </div>
+                
+                <form class="newsletter-group mb-4">
+                    <div class="d-flex border-bottom border-dark pb-2">
+                        <input type="email" class="newsletter-input" placeholder="Dirección de correo electrónico">
+                        <button type="submit" class="btn-enviar">Enviar</button>
+                    </div>
+                </form>
+                
+            </div>
+
+            <div class="col-lg-2 col-md-4 col-6 mb-4">
+                <h5 class="footer-heading">Acerca de</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="NOSOTROS.html">NOSOTROS</a></li>
+                    <li><a href="SERVICIOS.html">SERVICIOS</a></li>
+                    <li><a href="TIENDA.html">TIENDA</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-2 col-md-4 col-6 mb-4">
+                <h5 class="footer-heading">Contacto</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="CONTACTO.html">Contáctenos</a></li>
+                    <li><a href="NOSOTROS.html">Preguntas frecuentes</a></li>
+                    <li><a href="NOSOTROS.html">Acerca de mí</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-4 mb-4">
+                <h5 class="footer-heading">Síganos</h5>
+                <div class="footer-socials">
+                    <a href="https://www.facebook.com/"><i class="bi bi-facebook"></i></a>
+                    <a href="https://x.com/"><i class="bi bi--x"></i></a>
+                    <a href="https://www.instagram.com/"><i class="bi bi-instagram"></i></a>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="back-to-top-container d-none d-lg-block">
+            <div class="vertical-line"></div>
+            <a href="#heroCarousel" class="back-to-top-text">Volver arriba</a>
+        </div>
+    </div>
+</footer>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

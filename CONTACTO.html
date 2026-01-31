@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/Seccion.css">
+  </head>
+  <body> 
+    
+    <!--menu-->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Floristeria</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">INICIO</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="nosotros.html">NOSOTROS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicios.html">SERVICIOS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="TIENDA.html">TIENDA</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">CONTACTO</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <script>
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('#mainNav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-dark', 'shadow');
+                nav.style.padding = "10px 0";
+            } else {
+                nav.classList.remove('bg-dark', 'shadow');
+                nav.style.padding = "20px 0";
+            }
+        });
+    </script>
+
+
+<header class="about-hero" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('images/bg-contacto.jpg');">
+        <div class="container h-100 d-flex flex-column align-items-center justify-content-center text-center">
+            <span class="subtitle-script text-white">Nuestra Esencia</span>
+            <h1 class="display-3 text-white main-title">ContactoS</h1>
+        </div>
+    </header>
+
+    <section class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="row align-items-center g-5">
+                <div class="col-md-6">
+                    <img src="images/img-contato.jpg" class="img-fluid shadow-sm img-contacto-ajustada" alt="Ramo de flores">
+                </div>
+                
+                <div class="col-md-5">
+                    <span class="text-uppercase letter-spacing-2 small mb-2 d-block text-muted">Escribe un mensaje</span>
+                    <form action="#">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control contact-input" placeholder="Tu nombre" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control contact-input" placeholder="Tu correo" required>
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control contact-input" rows="5" placeholder="Deja tu mensaje" required></textarea>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn-send-black">ENVIAR</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="final-cta-section">
+    <div class="cta-overlay"></div>
+    
+    <div class="container-cta">
+        <div class="cta-content text-center">
+            <h4 class="cta-subtitle">Transforma tu hogar en un jardín eterno</h4>
+            
+            <h2 class="cta-title">Dale vida a cada rincón con arreglos frescos <br> que respiran frescura y estilo</h2>
+            
+            <a href="CONTACTO.html" class="btn-cta-outline">CONTACTANOS</a>
+        </div>
+    </div>
+</section>
+
+    <section class="map-full-width">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.83543450937!2d144.9537353153167!3d-37.81732767975171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d4c2b349649%3A0xb6899234e56160b1!2sEnvato!5e0!3m2!1ses!2scl!4v1611593333333!5m2!1ses!2scl" 
+            width="100%" height="450" allowfullscreen="" loading="lazy">
+        </iframe>
+    </section>
+
+    <footer class="footer-roisin py-5">
+    <div class="container position-relative">
+        <div class="row">
+            <div class="col-lg-5 col-md-12 mb-5 mb-lg-0">
+                <div class="footer-logo mb-4">
+                    
+                    <span class="logo-font">Floristeria</span>
+                </div>
+                
+                <form class="newsletter-group mb-4">
+                    <div class="d-flex border-bottom border-dark pb-2">
+                        <input type="email" class="newsletter-input" placeholder="Dirección de correo electrónico">
+                        <button type="submit" class="btn-enviar">Enviar</button>
+                    </div>
+                </form>
+                
+            </div>
+
+            <div class="col-lg-2 col-md-4 col-6 mb-4">
+                <h5 class="footer-heading">Acerca de</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="NOSOTROS.html">NOSOTROS</a></li>
+                    <li><a href="SERVICIOS.html">SERVICIOS</a></li>
+                    <li><a href="TIENDA.html">TIENDA</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-2 col-md-4 col-6 mb-4">
+                <h5 class="footer-heading">Contacto</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="CONTACTO.html">Contáctenos</a></li>
+                    <li><a href="NOSOTROS.html">Preguntas frecuentes</a></li>
+                    <li><a href="NOSOTROS.html">Acerca de mí</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-4 mb-4">
+                <h5 class="footer-heading">Síganos</h5>
+                <div class="footer-socials">
+                    <a href="https://www.facebook.com/"><i class="bi bi-facebook"></i></a>
+                    <a href="https://x.com/"><i class="bi bi--x"></i></a>
+                    <a href="https://www.instagram.com/"><i class="bi bi-instagram"></i></a>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="back-to-top-container d-none d-lg-block">
+            <div class="vertical-line"></div>
+            <a href="#heroCarousel" class="back-to-top-text">Volver arriba</a>
+        </div>
+    </div>
+    
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
